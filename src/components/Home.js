@@ -22,11 +22,6 @@ const Home = () => {
       icon: '🔍'
     },
     {
-      title: 'AI Analysis',
-      description: 'Advanced AI-powered threat detection and security analysis',
-      icon: '🤖'
-    },
-    {
       title: 'Security Tools',
       description: 'Professional-grade security testing and vulnerability assessment tools',
       icon: '🛡️'
@@ -59,7 +54,6 @@ const Home = () => {
             </div>
             <ul className="nav-menu">
               <li><a href="/tools-scan">Scanning & Information Gathering</a></li>
-              <li><a href="#ai">AI Analysis</a></li>
               <li><a href="#tools">Security Tools</a></li>
               <li><a href="#cloud">Cloud</a></li>
               <li><a href="#user">User Tools</a></li>
@@ -89,10 +83,10 @@ const Home = () => {
       {/* Main Content */}
       <main className="main-content">
         <div className="container">
-          {/* Six Essential Security Sessions */}
+          {/* Five Essential Security Sessions */}
           <section className="sessions-section">
             <h2 className="section-title">
-              {user ? `Welcome back, ${user.name}!` : 'Six Essential Security Sessions'}
+              {user ? `Welcome back, ${user.name}!` : 'Five Essential Security Sessions'}
             </h2>
             <p className="section-subtitle">
               {user ? 'Choose a security session to continue' : 'Comprehensive security solutions for modern digital infrastructure'}
@@ -215,7 +209,6 @@ const Home = () => {
                 <h4>Services</h4>
                 <ul>
                   <li><a href="#scanning">Scanning & Information Gathering</a></li>
-                  <li><a href="#ai">AI Analysis</a></li>
                   <li><a href="#tools">Security Tools</a></li>
                   <li><a href="#cloud">Cloud</a></li>
                   <li><a href="#user">User Tools</a></li>
